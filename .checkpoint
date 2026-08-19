@@ -1,0 +1,9 @@
+{
+    "version": 1,
+    "slug": "equivalence-partitioning",
+    "step": "created",
+    "completed_specs": [],
+    "pending_specs": ["check-username", "partition-tests"],
+    "created_at": "2026-08-19T00:00:00Z",
+    "updated_at": "2026-08-19T00:00:00Z"
+}
