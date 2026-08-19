@@ -1,0 +1,14 @@
+{
+    "name": "equivalence-partitioning",
+    "version": "0.1.0",
+    "description": "Companion code for the Autonoma blog post on equivalence partitioning: a username validator with six branches and one test per derived partition.",
+    "license": "MIT",
+    "private": true,
+    "type": "module",
+    "engines": {
+        "node": ">=20"
+    },
+    "scripts": {
+        "test": "node --test tests/partitions.test.js"
+    }
+}
